@@ -1,0 +1,1 @@
+[Getting started](https://github.com/triplebeta/SpecByExampleExtension/wiki/tutorials/SpecByExample-GettingStarted.mp4)
