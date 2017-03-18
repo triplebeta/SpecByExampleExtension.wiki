@@ -5,10 +5,9 @@ Below you find a number of screencasts showing capabilities of this extension to
 ### Install the extension, create a project and run your first test
 Shows you how to get the extension, create a solution for web testing and test the sample website.
 
-<video poster="https://github.com/triplebeta/SpecByExampleExtension/wiki/img/GettingStartedVideo1.PNG" width="320" height="180">
-  <source src="tutorials/SpecByExample-GettingStarted.mp4" type="video/mp4">
-  Your browser does not support the video tag.
-</video>
+<a href="https://github.com/triplebeta/SpecByExampleExtension/wiki/tutorials/SpecByExample-GettingStarted.mp4">
+<img src="https://github.com/triplebeta/SpecByExampleExtension/wiki/img/GettingStartedVideo1.PNG" width="320" height="180">
+</a>
 
 This video shows how to:
 - Install the extension
