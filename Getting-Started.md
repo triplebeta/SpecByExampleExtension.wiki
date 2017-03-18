@@ -1,6 +1,4 @@
-# Getting started with Selenium web testing using SpecFlow
-
-Below you find a number of screencasts showing capabilities of this extension to get started.
+Below you find a number of tutorial screencasts showing capabilities of this extension to get started.
 
 ### Install the extension, create a project and run your first test
 Shows you how to get the extension, create a solution for web testing and test the sample website.
