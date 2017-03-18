@@ -1,4 +1,4 @@
-Below you find a number of tutorial screencasts showing capabilities of this extension to get started. All sourcecode is available on Github at (https://github.com/triplebeta/SpecByExampleExtension/) for you to clone. The supporting Nuget package [SpecByExample.Common](https://www.nuget.org/packages/SpecByExample.Common/) is part of this and will have its own lifecycle.
+Below you find a number of tutorial screencasts showing capabilities of this extension to get started. All sourcecode is [available on Github](https://github.com/triplebeta/SpecByExampleExtension/) for you to clone. The supporting Nuget package [SpecByExample.Common](https://www.nuget.org/packages/SpecByExample.Common/) is part of this but has its own lifecycle.
 
 ### Install the extension, create a project and run your first test
 Shows you how to get the extension, create a solution for web testing and test the sample website.
