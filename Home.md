@@ -24,10 +24,22 @@ It uses the [SpecByExample Sample Website](http://specbyexamplesamplewebsite.azu
 
 Initially this scenario will fail. This makes sense since the first link on the page is the Home link, which does not take you to a different url.
 
+### Customizing code generation
+Shows how you can customize the T4 templates used to generate the code.
+
+<a href="https://github.com/triplebeta/SpecByExampleExtension/wiki/tutorials/SpecByExample-CustomizeT4CodeGeneration.mp4">
+<img src="https://github.com/triplebeta/SpecByExampleExtension/wiki/img/GettingStartedVideo1.PNG" width="320" height="180">
+</a>
+
+This video shows how to:
+- Add the T4 templates to your project
+- Move them next to your solution file so they can be used by multiple projects
+- Update the template by adding a header to the page
+- Run the custom tool to update the PageAdapter file
+
 
 ### Coming soon
 Screencasts for more advanced scenarios will be added:
 - Test a login to a website
 - Improve your model
-- Update code generation templates
 - Advanced: Add your custom control
